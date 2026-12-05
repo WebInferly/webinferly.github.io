@@ -1,0 +1,30 @@
+{
+  "name": "webinferly",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "MODE=dev vite-react-ssg dev --host 0.0.0.0",
+    "build": "vite-react-ssg build --mode pro",
+    "lint": "oxlint",
+    "preview": "npm run build && wrangler dev --env dev --port 8100",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hot-toast": "^2.6.1",
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^6.30.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "vite": "^8.4.0",
+    "vite-plugin-svgr": "^5.2.0",
+    "vite-react-ssg": "^0.9.3"
+  }
+}
