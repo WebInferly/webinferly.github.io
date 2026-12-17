@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/app-DZwDqIhq.js",
+    "file": "assets/app-BxOe9oKZ.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -8,16 +8,31 @@
       "node_modules/react-dom/client.js"
     ],
     "css": [
-      "assets/app-C5K-BQyy.css"
+      "assets/app-rv-9roWi.css"
+    ],
+    "assets": [
+      "assets/photo-face-swap.worker-CMyDiFK4.js"
     ]
   },
   "node_modules/react-dom/client.js": {
-    "file": "assets/client-9rvNTa3I.js",
+    "file": "assets/client-Dkz-V5Ve.js",
     "name": "client",
     "src": "node_modules/react-dom/client.js",
     "isDynamicEntry": true,
     "imports": [
       "index.html"
     ]
+  },
+  "_worker_assets/photo-face-swap.worker-CMyDiFK4.js": {
+    "src": "src/pages/faceswap/photo-face-swap.worker.js",
+    "file": "assets/photo-face-swap.worker-CMyDiFK4.js",
+    "assets": [
+      "assets/ort-wasm-simd-threaded.asyncify-AkdHdxrx.wasm",
+      "assets/ort-wasm-simd-threaded.asyncify-C87S2c-s.mjs"
+    ],
+    "isWorkerEntry": true,
+    "name": "photo-face-swap.worker",
+    "isDynamicEntry": false,
+    "isWorker": true
   }
 }
