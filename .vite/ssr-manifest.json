@@ -1,0 +1,58 @@
+{
+  "\u0000rolldown/runtime.js": [],
+  "\u0000vite/modulepreload-polyfill.js": [],
+  "\u0000vite/preload-helper.js": [],
+  "index.html": [],
+  "node_modules/@remix-run/router/dist/router.js": [],
+  "node_modules/goober/dist/goober.modern.js": [],
+  "node_modules/invariant/browser.js": [],
+  "node_modules/object-assign/index.js": [],
+  "node_modules/prop-types/checkPropTypes.js": [],
+  "node_modules/prop-types/factoryWithTypeCheckers.js": [],
+  "node_modules/prop-types/index.js": [],
+  "node_modules/prop-types/lib/ReactPropTypesSecret.js": [],
+  "node_modules/prop-types/lib/has.js": [],
+  "node_modules/react-dom/cjs/react-dom-client.development.js": [
+    "/assets/client-9rvNTa3I.js"
+  ],
+  "node_modules/react-dom/cjs/react-dom.development.js": [],
+  "node_modules/react-dom/client.js": [
+    "/assets/client-9rvNTa3I.js"
+  ],
+  "node_modules/react-dom/index.js": [],
+  "node_modules/react-fast-compare/index.js": [],
+  "node_modules/react-helmet-async/lib/index.module.js": [],
+  "node_modules/react-hot-toast/dist/index.mjs": [],
+  "node_modules/react-icons/fa6/index.mjs": [],
+  "node_modules/react-icons/fi/index.mjs": [],
+  "node_modules/react-icons/lib/iconBase.mjs": [],
+  "node_modules/react-icons/lib/iconContext.mjs": [],
+  "node_modules/react-is/cjs/react-is.development.js": [],
+  "node_modules/react-is/index.js": [],
+  "node_modules/react-router-dom/dist/index.js": [],
+  "node_modules/react-router/dist/index.js": [],
+  "node_modules/react/cjs/react-jsx-dev-runtime.development.js": [],
+  "node_modules/react/cjs/react-jsx-runtime.development.js": [],
+  "node_modules/react/cjs/react.development.js": [],
+  "node_modules/react/index.js": [],
+  "node_modules/react/jsx-dev-runtime.js": [],
+  "node_modules/react/jsx-runtime.js": [],
+  "node_modules/scheduler/cjs/scheduler.development.js": [
+    "/assets/client-9rvNTa3I.js"
+  ],
+  "node_modules/scheduler/index.js": [
+    "/assets/client-9rvNTa3I.js"
+  ],
+  "node_modules/shallowequal/index.js": [],
+  "node_modules/vite-react-ssg/dist/index.mjs": [],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.BhGKpaqQ.mjs": [],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.C1RTs5UA.mjs": [],
+  "src/assets/models.js": [],
+  "src/index.css": [],
+  "src/main.jsx": [],
+  "src/pages/components/footer.jsx": [],
+  "src/pages/components/header.jsx": [],
+  "src/pages/home.jsx": [],
+  "src/pages/layout.jsx": [],
+  "src/routes.jsx": []
+}
