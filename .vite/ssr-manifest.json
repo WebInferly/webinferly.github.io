@@ -39,13 +39,13 @@
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
   ],
   "node_modules/react-dom/cjs/react-dom-client.development.js": [
-    "/assets/client-Dkz-V5Ve.js"
+    "/assets/client-D8X96UGi.js"
   ],
   "node_modules/react-dom/cjs/react-dom.development.js": [
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
   ],
   "node_modules/react-dom/client.js": [
-    "/assets/client-Dkz-V5Ve.js"
+    "/assets/client-D8X96UGi.js"
   ],
   "node_modules/react-dom/index.js": [
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
@@ -105,10 +105,10 @@
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
   ],
   "node_modules/scheduler/cjs/scheduler.development.js": [
-    "/assets/client-Dkz-V5Ve.js"
+    "/assets/client-D8X96UGi.js"
   ],
   "node_modules/scheduler/index.js": [
-    "/assets/client-Dkz-V5Ve.js"
+    "/assets/client-D8X96UGi.js"
   ],
   "node_modules/shallowequal/index.js": [
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
@@ -144,6 +144,9 @@
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
   ],
   "src/pages/components/header.jsx": [
+    "/assets/photo-face-swap.worker-CMyDiFK4.js"
+  ],
+  "src/pages/faceswap/photo-face-swap-faqs.js": [
     "/assets/photo-face-swap.worker-CMyDiFK4.js"
   ],
   "src/pages/faceswap/photo-face-swap.jsx": [
