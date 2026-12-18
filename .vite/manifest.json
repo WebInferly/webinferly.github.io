@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/app-BnfzDHTA.js",
+    "file": "assets/app-DSlkhBc9.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -8,14 +8,19 @@
       "node_modules/react-dom/client.js"
     ],
     "css": [
-      "assets/app-CA8oIPa4.css"
+      "assets/app-DWUwYHuX.css"
     ],
     "assets": [
-      "assets/photo-face-swap.worker-D14L-cy6.js"
+      "assets/face-swap-worker-D14L-cy6.js",
+      "assets/MediaInfoModule-3PHcK7bP.wasm"
     ]
   },
+  "node_modules/mediainfo.js/dist/MediaInfoModule.wasm": {
+    "file": "assets/MediaInfoModule-3PHcK7bP.wasm",
+    "src": "node_modules/mediainfo.js/dist/MediaInfoModule.wasm"
+  },
   "node_modules/react-dom/client.js": {
-    "file": "assets/client-C_pJX7VU.js",
+    "file": "assets/client-CQBo9V4m.js",
     "name": "client",
     "src": "node_modules/react-dom/client.js",
     "isDynamicEntry": true,
@@ -23,11 +28,11 @@
       "index.html"
     ]
   },
-  "_worker_assets/photo-face-swap.worker-D14L-cy6.js": {
-    "src": "src/pages/faceswap/photo-face-swap.worker.js",
-    "file": "assets/photo-face-swap.worker-D14L-cy6.js",
+  "_worker_assets/face-swap-worker-D14L-cy6.js": {
+    "src": "src/pages/faceswap/face-swap-worker.js",
+    "file": "assets/face-swap-worker-D14L-cy6.js",
     "isWorkerEntry": true,
-    "name": "photo-face-swap.worker",
+    "name": "face-swap-worker",
     "isDynamicEntry": false,
     "isWorker": true
   }
