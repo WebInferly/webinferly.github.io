@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/app-BCWl3V1Y.js",
+    "file": "assets/app-BJthMeXX.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -8,14 +8,14 @@
       "node_modules/react-dom/client.js"
     ],
     "css": [
-      "assets/app-AXOr8MGF.css"
+      "assets/app-Ai9IJzLA.css"
     ],
     "assets": [
-      "assets/photo-face-swap.worker-CMyDiFK4.js"
+      "assets/photo-face-swap.worker-D14L-cy6.js"
     ]
   },
   "node_modules/react-dom/client.js": {
-    "file": "assets/client-D8X96UGi.js",
+    "file": "assets/client-yyBEp2oh.js",
     "name": "client",
     "src": "node_modules/react-dom/client.js",
     "isDynamicEntry": true,
@@ -23,13 +23,9 @@
       "index.html"
     ]
   },
-  "_worker_assets/photo-face-swap.worker-CMyDiFK4.js": {
+  "_worker_assets/photo-face-swap.worker-D14L-cy6.js": {
     "src": "src/pages/faceswap/photo-face-swap.worker.js",
-    "file": "assets/photo-face-swap.worker-CMyDiFK4.js",
-    "assets": [
-      "assets/ort-wasm-simd-threaded.asyncify-AkdHdxrx.wasm",
-      "assets/ort-wasm-simd-threaded.asyncify-C87S2c-s.mjs"
-    ],
+    "file": "assets/photo-face-swap.worker-D14L-cy6.js",
     "isWorkerEntry": true,
     "name": "photo-face-swap.worker",
     "isDynamicEntry": false,
